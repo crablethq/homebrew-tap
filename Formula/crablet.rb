@@ -2,28 +2,28 @@
 class Crablet < Formula
   desc "Run commands in your own Linux sandbox in the cloud"
   homepage "https://crablet.dev"
-  version "0.19.0"
+  version "0.20.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/crablethq/crablet-sdk/releases/download/v0.19.0/crablet-darwin-arm64.tar.gz"
-      sha256 "1e935642cbfe60d0c582aefc9468c5c80b2840d1a0d0b13b8343ff947da6601d"
+      url "https://github.com/crablethq/crablet-sdk/releases/download/v0.20.0/crablet-darwin-arm64.tar.gz"
+      sha256 "d92f2079cf45164b8e006d5533f385933a4d42e33fae9181910847919d4db6d4"
     end
     on_intel do
-      url "https://github.com/crablethq/crablet-sdk/releases/download/v0.19.0/crablet-darwin-x64.tar.gz"
-      sha256 "c508e67c183711663afb1e87af3d2fac9a9d74606b736b2951898ab2632348c1"
+      url "https://github.com/crablethq/crablet-sdk/releases/download/v0.20.0/crablet-darwin-x64.tar.gz"
+      sha256 "ed7385adfeb0650f28369684f1134be61c5197e7e0e3af9771fe61e513f0628a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crablethq/crablet-sdk/releases/download/v0.19.0/crablet-linux-arm64.tar.gz"
-      sha256 "da4bce3a2dfa1e8c09464a73ab83dc186eb26cb1e92b2cf1961dcc0741d94a9f"
+      url "https://github.com/crablethq/crablet-sdk/releases/download/v0.20.0/crablet-linux-arm64.tar.gz"
+      sha256 "f47f2b2f01d8cb9661a50710138f0510b0404e4d6d02ae9f8d67fbc9bb5d6f26"
     end
     on_intel do
-      url "https://github.com/crablethq/crablet-sdk/releases/download/v0.19.0/crablet-linux-x64.tar.gz"
-      sha256 "c574fdd3f0dd1d7a6bc87008261b5f5ffcb892027d529eca6861936ce0806b3b"
+      url "https://github.com/crablethq/crablet-sdk/releases/download/v0.20.0/crablet-linux-x64.tar.gz"
+      sha256 "cded80be568c1b40a9b6d9a86886f09aeb2094dd1b5e21bc21df127023d70c43"
     end
   end
 
